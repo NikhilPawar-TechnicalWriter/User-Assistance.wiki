@@ -2,4 +2,5 @@
 ## Sub-Title
 Here is my documentation.
 
-Sr. No.|
+| Sr. No. | Descriptions | QTY | Price/Unit | Total Price |
+---|---|---|---|---
