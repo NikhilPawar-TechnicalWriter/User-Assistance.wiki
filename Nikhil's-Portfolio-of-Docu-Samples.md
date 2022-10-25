@@ -17,14 +17,11 @@ Here is my documentation.
 
 ![This is Cutter](https://github.com/NikhilPawar-TechnicalWriter/User-Assistance/blob/main/WhatsApp%20Image%202022-07-14%20at%2012.39.15.jpeg)
 
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
+         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+      </a>
+</div>
+
 [nikhilpawar.techwriter@outlook.com](mailto:nikhilpawar.techwriter@outlook.com)
 
-<div align="left">
-
-      <a href="https://www.youtube.com/watch?v=I0-6D2QPC2o">
-
-         <img src="https://img.youtube.com/vi/I0-6D2QPC2o/0.jpg" style="width:100%;">
-
-      </a>
-
-</div>
