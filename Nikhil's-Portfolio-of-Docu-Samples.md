@@ -18,8 +18,8 @@ Here is my documentation.
 ![This is Cutter](https://github.com/NikhilPawar-TechnicalWriter/User-Assistance/blob/main/WhatsApp%20Image%202022-07-14%20at%2012.39.15.jpeg)
 
 <div align="left">
-      <a href="https://www.youtube.com/watch?v=zEf423kYfqk&list=RDzEf423kYfqk&start_radio=1">
-         <img src="https://img.youtube.com/vi/zEf423kYfqk&list=RDzEf423kYfqk&start_radio=1/0.jpg" style="width:100%;">
+      <a href="https://www.youtube.com/watch?v=5eBBdBEbbXQ">
+         <img src="https://img.youtube.com/vi/5eBBdBEbbXQ/0.jpg" style="width:100%;">
       </a>
 </div>
 
