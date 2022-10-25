@@ -19,7 +19,7 @@ Here is my documentation.
 
 <div align="Center">
       <a href="https://www.youtube.com/watch?v=5eBBdBEbbXQ">
-         <img src="https://img.youtube.com/vi/5eBBdBEbbXQ/0.jpg" style="width:150%;">
+         <img src="https://img.youtube.com/vi/5eBBdBEbbXQ/0.jpg" style="width:50%;">
       </a>
 </div>
 
