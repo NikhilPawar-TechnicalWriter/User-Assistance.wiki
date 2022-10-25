@@ -4,4 +4,4 @@ Here is my documentation.
 
 | Sr. No. | Descriptions | QTY | Price/Unit | Total Price |
 ---|---|---|---|---
-| 1. | Actuator | 2 | 10,000 | 20,000 |
+|   1. | Actuator | 2 | 10,000 | 20,000 |
