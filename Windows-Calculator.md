@@ -25,5 +25,6 @@ Calculator ships regularly with new features and bug fixes. You can get the late
 Prerequisites:
 
 * Your computer must be running Windows 11, build 22000 or newer.
-* Please install if already not installed. Follow [this procedure](https://github.com/microsoft/calculator#getting-started) to install latest version of Window (Microsoft) Calculator.
+* Please install if already not installed. You can get the latest version of Calculator in the [Microsoft Store](https://www.microsoft.com/store/apps/9WZDNCRFHVN5).
+* To get started, select the **Start ![Button](https://github.com/NikhilPawar-TechnicalWriter/User-Assistance/blob/main/images/Calculator/Images/Button.png)**, and then select **Calculator** in the list of apps.
 
