@@ -28,3 +28,4 @@ Prerequisites:
 * Please install if already not installed. You can get the latest version of Calculator in the [Microsoft Store](https://www.microsoft.com/store/apps/9WZDNCRFHVN5).
 * To get started, select the **Start ![Button](https://github.com/NikhilPawar-TechnicalWriter/User-Assistance/blob/main/images/Calculator/Images/Button.png)**, and then select **Calculator** in the list of apps.
 
+
