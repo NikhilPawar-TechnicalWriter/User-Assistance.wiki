@@ -19,3 +19,11 @@ Calculator ships regularly with new features and bug fixes. You can get the late
 * Currency conversion based on data retrieved from [Bing](https://www.bing.com/).
 * [Infinite precision](https://en.wikipedia.org/wiki/Arbitrary-precision_arithmetic) for basic arithmetic operations (addition, subtraction, 
   multiplication, division) so that calculations never lose precision.
+
+## Getting Started
+
+Prerequisites:
+
+* Your computer must be running Windows 11, build 22000 or newer.
+* Please install if already not installed. Follow [this procedure](https://github.com/microsoft/calculator#getting-started) to install latest version of Window (Microsoft) Calculator.
+
