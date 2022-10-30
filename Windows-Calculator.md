@@ -55,5 +55,74 @@ In Scientific Mode in addition to basic math operations, you can use scientific 
 
 ![functions](https://github.com/NikhilPawar-TechnicalWriter/User-Assistance/blob/main/images/Calculator/Images/functions.png)
 
+## Programmer Mode
+
+In programmer mode you can switch between different number systems—binary, decimal, hexadecimal, and octal. You can also use programmer mode for operations like working with logic gates—Or, And, Xor, and Not and bit shifting—Lsh, Rsh, RoR, and RoL.
+
+![Programmer mode](https://github.com/NikhilPawar-TechnicalWriter/User-Assistance/blob/main/images/Calculator/Images/Programmer.png)
+
+You can also switch between Byte (8 bits), Word (16 bits), DWord (32 bits), and QWord (64 bits) and have an option for binary bit toggling.
+
+![Byte](https://github.com/NikhilPawar-TechnicalWriter/User-Assistance/blob/main/images/Calculator/Images/Byte.png)
+
+## Date Calculation Mode
+
+You can use Date Calculation Mode to calculate the difference between two specific dates. 
+
+Calculate the difference between two specific dates select the start date and end date, and the calculator will determine the months, weeks, and days between the two.
+
+![Date Calculations](https://github.com/NikhilPawar-TechnicalWriter/User-Assistance/blob/main/images/Calculator/Images/Date%20Calculations.png)
+
+## Convert Measurements
+
+You can use convert functions to convert parameters like:
+
+* Currency 
+
+* Volume
+
+* Length
+
+* Weight and mass
+
+* Temperature
+
+* Energy
+
+* Area
+
+* Speed
+
+* Time
+
+* Power
+
+* Data
+
+* Pressure
+
+* Angle
+
+**For Example:**
+
+Click the **Open Navigation**![Open Navigation Button](https://github.com/NikhilPawar-TechnicalWriter/User-Assistance/blob/main/images/Calculator/Images/Open%20Navigation.png) to select **length** from the list in the “Converter” section.
+
+![Converter Options](https://github.com/NikhilPawar-TechnicalWriter/User-Assistance/blob/main/images/Calculator/Images/Converter%20Options.png)
+
+Click the first measurement
+
+![Length Converter](https://github.com/NikhilPawar-TechnicalWriter/User-Assistance/blob/main/images/Calculator/Images/Length%20Converter.png)
+
+this will be the input—and select a unit from the list provided.
+
+![First unit](https://github.com/NikhilPawar-TechnicalWriter/User-Assistance/blob/main/images/Calculator/Images/First%20unit.png) 
+
+Click the second measurement—this will be the output—and select a unit there as well.
+
+![Second Unit](https://github.com/NikhilPawar-TechnicalWriter/User-Assistance/blob/main/images/Calculator/Images/Second%20Unit.png)
+
+Now, enter your measurement, and the calculator will convert it for you. It also shows a few other related conversions along the bottom.
+
+![Length Conversion](https://github.com/NikhilPawar-TechnicalWriter/User-Assistance/blob/main/images/Calculator/Images/Length%20Conversion.png)
 
 
