@@ -28,4 +28,8 @@ Prerequisites:
 * Please install if already not installed. You can get the latest version of Calculator in the [Microsoft Store](https://www.microsoft.com/store/apps/9WZDNCRFHVN5).
 * To get started, select the **Start ![Button](https://github.com/NikhilPawar-TechnicalWriter/User-Assistance/blob/main/images/Calculator/Images/Button.png)**, and then select **Calculator** in the list of apps.
 
+![](https://github.com/NikhilPawar-TechnicalWriter/User-Assistance/blob/main/images/Calculator/Images/Screenshot%20Basic.png)
 
+## Switch Between Calculator modes
+
+Select the **Open Navigation**![Open Navigation Button](https://github.com/NikhilPawar-TechnicalWriter/User-Assistance/blob/main/images/Calculator/Images/Open%20Navigation.png) to switch modes. Use **Standard mode** for basic math, **Scientific** for advanced calculations, **Programmer** for binary code, **Date calculation** for working with dates, and options under **Converter** for converting units of measurement.
