@@ -171,8 +171,7 @@ The Calculator app has keyboard shortcuts integrated into it to make things a bi
 
 Also, there are some other shortcuts you can use. You can find a full list of these shortcuts on the [Microsoft Support Windows Keyboard Shortcuts](https://support.microsoft.com/en-ca/help/13805/windows-keyboard-shortcuts-in-apps#cal) page, but here are a few of the more generally useful ones:
 
-Alt+(1-4): Hold down Alt and press any number from one to four to switch to the different calculator modes.
-Delete: Clear the current input (this works like the CE key on the calculator)
-Esc: Clear all input (this works like the C key on the calculator)
-Ctrl+H: Turn history on and off.
-And that’s about it—probably more than you ever wanted to know about the Windows Calculator. Still, it’s an underappreciated tool that packs in a lot of useful features.
+* Alt+(1-4): Hold down Alt and press any number from one to four to switch to the different calculator modes.
+* Delete:    Clear the current input (this works like the CE key on the calculator)
+* Esc:       Clear all input (this works like the C key on the calculator)
+* Ctrl+H:    Turn history on and off.
