@@ -9,7 +9,7 @@ Calculator ships regularly with new features and bug fixes. You can get the late
 
 ## Features
 
-* Standard Calculator functionality which offers basic operations and evaluates commands immediately as they are entered.
+* [Standard Calculator](https://github.com/NikhilPawar-TechnicalWriter/User-Assistance/wiki/Windows-Calculator#standard-mode) functionality which offers basic operations and evaluates commands immediately as they are entered.
 * Scientific Calculator functionality which offers expanded operations and evaluates commands using order of operations.
 * Graphing Calculator functionality which offer to display plotted graphs for various mathematical models including to display plotted graphs.
 * Programmer Calculator functionality which offers common mathematical operations for developers including conversion between common bases.
