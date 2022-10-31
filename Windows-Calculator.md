@@ -163,5 +163,16 @@ You can access history in two ways in Calculator app.
 
 To delete an individual entry, right-click it and then click the “Delete” command. To delete the entire history, click the little trashcan icon at the bottom right of the pane.
 
-![image](https://user-images.githubusercontent.com/116631115/198959731-355c249b-8ced-498e-b94f-7701fc4b174c.png)
+![Delete Individual History](https://github.com/NikhilPawar-TechnicalWriter/User-Assistance/blob/main/images/Calculator/Images/Delete%20Individual%20History.png)
 
+## Keyboard Shortcuts
+
+The Calculator app has keyboard shortcuts integrated into it to make things a bit easier for those of us that like to use hotkeys to get around the desktop. To start with, if you have a number pad on your keyboard, make sure NumLock is turned on and then you can use the pad to perform calculations.
+
+Also, there are some other shortcuts you can use. You can find a full list of these shortcuts on the [Microsoft Support Windows Keyboard Shortcuts](https://support.microsoft.com/en-ca/help/13805/windows-keyboard-shortcuts-in-apps#cal) page, but here are a few of the more generally useful ones:
+
+Alt+(1-4): Hold down Alt and press any number from one to four to switch to the different calculator modes.
+Delete: Clear the current input (this works like the CE key on the calculator)
+Esc: Clear all input (this works like the C key on the calculator)
+Ctrl+H: Turn history on and off.
+And that’s about it—probably more than you ever wanted to know about the Windows Calculator. Still, it’s an underappreciated tool that packs in a lot of useful features.
