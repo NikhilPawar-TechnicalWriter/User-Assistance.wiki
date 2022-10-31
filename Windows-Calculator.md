@@ -140,3 +140,28 @@ Now, enter your measurement, and the calculator will convert it for you. It also
 
 ![Saved number in memory](https://github.com/NikhilPawar-TechnicalWriter/User-Assistance/blob/main/images/Calculator/Images/Saved%20in%20Memory.png)
 
+If you’d rather have your memory queue always open, resize your window horizontally and it should pop open when it has enough space to show it all.
+
+![Show Memory](https://github.com/NikhilPawar-TechnicalWriter/User-Assistance/blob/main/images/Calculator/Images/Show%20Memory.png)
+
+## Accessing the History
+
+You can access history in two ways in Calculator app. 
+
+* Click the history button located in the top right corner. This shows you the list of recent calculations. 
+  Click on anything in the history to load it back into the calculator’s input box.
+
+![Accessing History](https://github.com/NikhilPawar-TechnicalWriter/User-Assistance/blob/main/images/Calculator/Images/Accessing%20History.png)
+
+* You can keep the history open, resize the Calculator window horizontally and it should pop up when the window is big enough.
+
+![Always show history](https://github.com/NikhilPawar-TechnicalWriter/User-Assistance/blob/main/images/Calculator/Images/Always%20show%20history.png)
+
+## Delete the History
+
+* You can delete individual entries from your history or delete the entire history at once.
+
+To delete an individual entry, right-click it and then click the “Delete” command. To delete the entire history, click the little trashcan icon at the bottom right of the pane.
+
+![image](https://user-images.githubusercontent.com/116631115/198959731-355c249b-8ced-498e-b94f-7701fc4b174c.png)
+
