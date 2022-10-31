@@ -10,13 +10,13 @@ Calculator ships regularly with new features and bug fixes. You can get the late
 ## Features
 
 * [Standard Calculator](https://github.com/NikhilPawar-TechnicalWriter/User-Assistance/wiki/Windows-Calculator#standard-mode) functionality which offers basic operations and evaluates commands immediately as they are entered.
-* Scientific Calculator functionality which offers expanded operations and evaluates commands using order of operations.
+* [Scientific Calculator](https://github.com/NikhilPawar-TechnicalWriter/User-Assistance/wiki/Windows-Calculator#scientific-mode) functionality which offers expanded operations and evaluates commands using order of operations.
 * Graphing Calculator functionality which offer to display plotted graphs for various mathematical models including to display plotted graphs.
-* Programmer Calculator functionality which offers common mathematical operations for developers including conversion between common bases.
-* Date Calculation functionality which offers the difference between two dates, as well as the ability to add/subtract years, months and/or days to/from 
+* [Programmer calculator](https://github.com/NikhilPawar-TechnicalWriter/User-Assistance/wiki/Windows-Calculator#programmer-mode) functionality which offers common mathematical operations for developers including conversion between common bases.
+* [Date  Calculation](https://github.com/NikhilPawar-TechnicalWriter/User-Assistance/wiki/Windows-Calculator#date-calculation-mode) functionality which offers the difference between two dates, as well as the ability to add/subtract years, months and/or days to/from 
   a given input date.
-* Calculation history and memory capabilities.
-* Conversion between many units of measurement.
+* Calculation [history](https://github.com/NikhilPawar-TechnicalWriter/User-Assistance/wiki/Windows-Calculator#accessing-the-history) and [memory](https://github.com/NikhilPawar-TechnicalWriter/User-Assistance/wiki/Windows-Calculator#storing-numbers-in-memory) capabilities.
+* [Conversion](https://github.com/NikhilPawar-TechnicalWriter/User-Assistance/wiki/Windows-Calculator#convert-measurements) between many units of measurement.
 * Currency conversion based on data retrieved from [Bing](https://www.bing.com/).
 * [Infinite precision](https://en.wikipedia.org/wiki/Arbitrary-precision_arithmetic) for basic arithmetic operations (addition, subtraction, 
   multiplication, division) so that calculations never lose precision.
@@ -35,11 +35,11 @@ Prerequisites:
 
 * Select the **Open Navigation**![Open Navigation Button](https://github.com/NikhilPawar-TechnicalWriter/User-Assistance/blob/main/images/Calculator/Images/Open%20Navigation.png) to switch modes. 
 
-* Use **Standard mode** for basic math, **Scientific** for advanced calculations, **Graphing** for displaying graphs, **Programmer** for binary code, **Date calculation** for working with dates, and options under **Converter** for converting units of measurement.
+* Use [Standard Calculator](https://github.com/NikhilPawar-TechnicalWriter/User-Assistance/wiki/Windows-Calculator#standard-mode) for basic math, [Scientific Calculator](https://github.com/NikhilPawar-TechnicalWriter/User-Assistance/wiki/Windows-Calculator#scientific-mode) for advanced calculations, **Graphing** for displaying graphs, [Programmer calculator](https://github.com/NikhilPawar-TechnicalWriter/User-Assistance/wiki/Windows-Calculator#programmer-mode) for binary code, [Date  Calculation](https://github.com/NikhilPawar-TechnicalWriter/User-Assistance/wiki/Windows-Calculator#date-calculation-mode) for working with dates, and options under [Conversion](https://github.com/NikhilPawar-TechnicalWriter/User-Assistance/wiki/Windows-Calculator#convert-measurements) for converting units of measurement.
 
 ![Calculator Modes](https://github.com/NikhilPawar-TechnicalWriter/User-Assistance/blob/main/images/Calculator/Images/Calculator%20Options.png)
 
-Get familiar with various modes. 
+Let's get familiar with various modes. 
 
 ## Standard Mode
 
